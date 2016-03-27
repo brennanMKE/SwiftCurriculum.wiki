@@ -25,5 +25,6 @@
  * Special Topic: JSON Parsing Manually
  * Automated Testing
 
- * (Checklist)[https://github.com/brennanMKE/SwiftCurriculum/wiki/Checklist]
- * (Reading list)[https://github.com/brennanMKE/SwiftCurriculum/wiki/Reading-List]
+ * [Resources](https://github.com/brennanMKE/SwiftCurriculum/wiki/Resources)
+ * [Checklist](https://github.com/brennanMKE/SwiftCurriculum/wiki/Checklist)
+ * [Reading list](https://github.com/brennanMKE/SwiftCurriculum/wiki/Reading-List)
