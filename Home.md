@@ -3,16 +3,20 @@
    * Primitive Types
    * Enums
  * Properties and Variables
-   * getters
-   * setters
-   * lazy
-   * optional
-   * non-optional
-   * unowned
+   * Getters
+   * Setters
+   * Lazy
+   * Optional
+   * Non-optional
+   * Unowned
  * Functions
+   * Basic functions
+   * Functions with blocks
+   * Functions as variables
  * Optionals
-   * guard
-   * if let
+   * Guard
+   * If let
+ * Error Handling
  * Classes and Initialization
  * Control Flow (if/then, loops)
  * View Controller Lifecycle
@@ -20,3 +24,6 @@
  * Protocol Oriented Programming
  * Special Topic: JSON Parsing Manually
  * Automated Testing
+
+ * (Checklist)[https://github.com/brennanMKE/SwiftCurriculum/wiki/Checklist]
+ * (Reading list)[https://github.com/brennanMKE/SwiftCurriculum/wiki/Reading-List]
