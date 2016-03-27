@@ -1,3 +1,9 @@
+ * [Resources](https://github.com/brennanMKE/SwiftCurriculum/wiki/Resources)
+ * [Checklist](https://github.com/brennanMKE/SwiftCurriculum/wiki/Checklist)
+ * [Reading list](https://github.com/brennanMKE/SwiftCurriculum/wiki/Reading-List)
+
+## Topics
+
  * Types
    * Strings and Characters
    * Primitive Types
@@ -25,6 +31,3 @@
  * Special Topic: JSON Parsing Manually
  * Automated Testing
 
- * [Resources](https://github.com/brennanMKE/SwiftCurriculum/wiki/Resources)
- * [Checklist](https://github.com/brennanMKE/SwiftCurriculum/wiki/Checklist)
- * [Reading list](https://github.com/brennanMKE/SwiftCurriculum/wiki/Reading-List)
