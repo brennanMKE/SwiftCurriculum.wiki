@@ -1,0 +1,6 @@
+ * [Swift Language Guide](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309) (Apple)
+ * [A Swift Kickstart](https://itunes.apple.com/us/book/a-swift-kickstart/id891801923?mt=11) (Daniel Steinberg)
+ * [Swift Thinking](http://www.slideshare.net/natashatherobot/altconf-2015-swift-thinking) (Natasha the Robot)
+ * [Swift 1.2](http://nshipster.com/swift-1.2/) (NSHipster) 
+ * [iOS Dev Weekly](https://iosdevweekly.com/) 
+ * [Swift Bytes](http://swiftbitesapp.com/)
