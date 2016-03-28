@@ -25,8 +25,11 @@
  * Error Handling
  * Classes and Initialization
  * Control Flow (if/then, loops)
- * View Controller Lifecycle
- * View Lifecycle
+ * Mapping, Filtering and Reducing
+ * Lifecycles
+   * Objects
+   * View Controllers
+   * Views
  * Protocol Oriented Programming
  * Special Topic: JSON Parsing Manually
  * Automated Testing
