@@ -33,4 +33,6 @@
  * Protocol Oriented Programming
  * Special Topic: JSON Parsing Manually
  * Automated Testing
-
+   * Unit Tests
+   * Code Coverage
+   * Functional Programming for Test Automation
