@@ -13,6 +13,8 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [ ] using optional IBOutlet properties
  * [ ] classes
  * [ ] inheritance
+ * [ ] inheritance with protocols
+ * [ ] inheritance with generics
  * [ ] access control
  * [ ] advanced operators
  * [ ] init and deinit lifecycle
