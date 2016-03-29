@@ -1,7 +1,7 @@
 The following list of topics will be covered as a part of the curriculum. Topics will be added over time, especially as new language versions are released.
 
  * [x] properties (setters and getters)
- * [ ] weak properties (weak var)
+ * [x] weak properties (weak var)
  * [ ] strong properties (let)
  * [ ] properties observers
  * [ ] unowned properties
