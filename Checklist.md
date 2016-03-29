@@ -3,6 +3,7 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [x] properties (setters and getters)
  * [ ] weak properties (weak var)
  * [ ] strong properties (let)
+ * [ ] properties observers
  * [ ] unowned properties
  * [ ] detecting and preventing circular references
  * [ ] constants
