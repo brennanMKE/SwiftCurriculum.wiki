@@ -43,6 +43,9 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [ ] error handling
  * [ ] protocol extensions
  * [ ] print (placeholders for values)
+ * [ ] debugging with Swift
+ * [ ] description property
+ * [ ] debugDescription property
  * [ ] pattern matching
  * [ ] early exits
  * [ ] UIStackView
