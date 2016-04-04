@@ -12,3 +12,4 @@
  * [When to use map, flatMap, or for loops in Swift](http://www.mokacoding.com/blog/when-to-use-map-flatmap-for/)
  * [Mocks in Swift via Protocols](http://blog.eliperkins.me/mocks-in-swift-via-protocols)
  * [Swift: Don’t Forget To Keep Your IBOutlets Private!](http://natashatherobot.com/swift-iboutlets-private/)
+ * [Swift Property Observers](http://www.codingexplorer.com/swift-property-observers/)
