@@ -6,6 +6,7 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [ ] properties observers (willSet and didSet)
  * [ ] unowned properties
  * [ ] lazy properties
+ * [ ] overriding properties
  * [ ] detecting and preventing circular references
  * [ ] constants
  * [ ] defining a local optional variable
