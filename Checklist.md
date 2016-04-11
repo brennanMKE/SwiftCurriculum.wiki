@@ -4,8 +4,8 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [x] weak properties (weak var)
  * [x] strong properties and variables (let and var)
  * [x] properties observers (willSet and didSet)
+ * [x] lazy properties
  * [ ] unowned properties
- * [ ] lazy properties
  * [ ] overriding properties
  * [ ] detecting and preventing circular references
  * [ ] constants
