@@ -12,6 +12,9 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [ ] defining a local optional variable
  * [ ] unwrapping an option to a non-optional with if let
  * [ ] using guard
+ * [ ] blocks
+ * [ ] methods with blocks
+ * [ ] blocks and capture lists
  * [ ] using an initialize closure on a property
  * [ ] using optional IBOutlet properties
  * [ ] classes
