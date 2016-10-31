@@ -6,15 +6,15 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [x] properties observers (willSet and didSet)
  * [x] lazy properties
  * [x] unowned properties
- * [ ] overriding properties
+ * [ ] public, private, open and fileprivate
+ * [ ] closures and capture lists
  * [ ] detecting and preventing circular references
+ * [ ] overriding properties
  * [ ] constants
  * [ ] defining a local optional variable
  * [ ] unwrapping an option to a non-optional with if let
  * [ ] using guard
- * [ ] blocks
- * [ ] methods with blocks
- * [ ] blocks and capture lists
+ * [ ] functions with closures
  * [ ] using an initialize closure on a property
  * [ ] using optional IBOutlet properties
  * [ ] classes
@@ -48,8 +48,8 @@ The following list of topics will be covered as a part of the curriculum. Topics
  * [ ] protocol extensions
  * [ ] print (placeholders for values)
  * [ ] debugging with Swift
- * [ ] description property
- * [ ] debugDescription property
+ * [ ] description property with CustomStringConvertible
+ * [ ] debugDescription property with DebugPrintable
  * [ ] pattern matching
  * [ ] early exits
  * [ ] UIStackView
